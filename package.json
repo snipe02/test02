@@ -1,0 +1,14 @@
+{
+  "name": "daily-task",
+  "version": "2.2.0",
+  "private": true,
+  "description": "Lembrete diário de tarefas — Node + SQLite (sem dependências externas)",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "start": "node scripts/start.js",
+    "dev": "node --watch scripts/start.js",
+    "setup": "node scripts/setup.js",
+    "verificar": "node scripts/verificar.js",
+    "redefinir-senha": "node scripts/redefinir-senha.js"
+  }
+}

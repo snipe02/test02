@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: daily-task
+    runtime: node
+    plan: starter            # disco persistente exige plano pago
+    buildCommand: echo "sem dependências"
+    startCommand: node scripts/start.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.14.0
+      - key: DB_PATH
+        value: /var/data/dailytask.db
+      - key: JWT_SECRET
+        generateValue: true
+      - key: TZ_APP
+        value: America/Fortaleza
+    disk:
+      name: dados
+      mountPath: /var/data
+      sizeGB: 1
